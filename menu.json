@@ -1,0 +1,75 @@
+{
+  "dzisiaj": {
+    "data": "Czwartek, 17 grudnia",
+    "godziny": "11:30 – 14:00",
+    "zupa": "Zupa ogórkowa",
+    "drugie": "Pierogi ruskie z cebulką",
+    "deser": "Banan",
+    "alergeny": "gluten, mleko, jaja",
+    "kcal": "640 kcal"
+  },
+  "tydzien": [
+    {
+      "id": "pon",
+      "dzien": "Poniedziałek",
+      "zupa": "Zupa pomidorowa",
+      "drugie": "Kurczak z ziemniakami",
+      "deser": "Jabłko"
+    },
+    {
+      "id": "wt",
+      "dzien": "Wtorek",
+      "zupa": "Rosół",
+      "drugie": "Makaron z sosem",
+      "deser": "Jogurt"
+    },
+    {
+      "id": "sr",
+      "dzien": "Środa",
+      "zupa": "Barszcz czerwony",
+      "drugie": "Kotlet mielony z kaszą",
+      "deser": "Budyń"
+    },
+    {
+      "id": "czw",
+      "dzien": "Czwartek",
+      "zupa": "Zupa ogórkowa",
+      "drugie": "Pierogi ruskie",
+      "deser": "Banan"
+    },
+    {
+      "id": "pt",
+      "dzien": "Piątek",
+      "zupa": "Zupa żurek",
+      "drugie": "Ryba z ziemniakami i surówką",
+      "deser": "Kiwi"
+    }
+  ],
+  "glosowanie": {
+    "dzienOpis": "wtorek, 15 grudnia",
+    "koniec": "poniedziałku, godz. 18:00",
+    "propozycje": [
+      {
+        "id": "kotlet",
+        "nazwa": "Kotlet z serem i surówką",
+        "alergeny": "gluten, mleko, jaja",
+        "kcal": "620 kcal",
+        "glosyStartowe": 42
+      },
+      {
+        "id": "kurczak",
+        "nazwa": "Kurczak z ryżem i warzywami",
+        "alergeny": "bez glutenu, soja",
+        "kcal": "480 kcal",
+        "glosyStartowe": 78
+      },
+      {
+        "id": "placki",
+        "nazwa": "Placki ziemniaczane ze śmietaną",
+        "alergeny": "gluten, mleko",
+        "kcal": "550 kcal",
+        "glosyStartowe": 31
+      }
+    ]
+  }
+}

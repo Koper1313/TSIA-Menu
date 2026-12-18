@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu - Szkolny Bufet</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-content">
+      <div class="logo" id="logoBtn">Menu</div>
+      <nav>
+        <button class="nav-btn active" data-view="home">Strona główna</button>
+        <button class="nav-btn" data-view="week">Menu tygodnia</button>
+        <button class="nav-btn" data-view="vote">Głosowanie</button>
+        <button class="nav-btn auth-btn" id="navAuthBtn" data-view="login">Zaloguj się</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Makieta 3: Strona główna -->
+    <section id="view-home" class="view active">
+      <h1>Dzisiejszy obiad</h1>
+      <p class="subtitle" id="today-subtitle">Ładowanie danych...</p>
+      
+      <div class="home-grid">
+        <div class="card card-blue" id="today-menu-card">
+          <!-- Wypełniane dynamicznie przez JS -->
+        </div>
+        <div class="card card-green">
+          <h3>Głosowanie otwarte</h3>
+          <p>Wybierz obiad na kolejne dni szkolne i pomóż zaplanować menu stołówki.</p>
+          <p class="small-text">Głosowanie trwa do godz. 18:00.</p>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="btn btn-primary" data-go="week">Zobacz menu tygodnia</button>
+        <button class="btn btn-success" data-go="vote">Zagłosuj na kolejne dni</button>
+      </div>
+    </section>
+
+    <!-- Makieta 1: Menu tygodnia -->
+    <section id="view-week" class="view">
+      <h1>Menu obiadów na ten tydzień</h1>
+      <p class="subtitle">Wybierz dzień, aby zobaczyć szczegóły lub przejść do głosowania.</p>
+      <div class="week-grid" id="week-grid">
+        <!-- Wypełniane dynamicznie przez JS -->
+      </div>
+    </section>
+
+    <!-- Makieta 2: Głosowanie na dzień -->
+    <section id="view-vote" class="view">
+      <h1 id="vote-title">Głosowanie</h1>
+      <p class="subtitle" id="vote-subtitle">Wybierz jedną propozycję.</p>
+      
+      <div id="vote-status-banner" class="info-banner hidden"></div>
+
+      <div class="vote-grid" id="vote-grid">
+        <!-- Wypełniane dynamicznie przez JS -->
+      </div>
+
+      <div class="vote-results" id="vote-results">
+        <!-- Wyniki procentowe generowane przez JS -->
+      </div>
+    </section>
+
+    <!-- Makieta 4: Logowanie -->
+    <section id="view-login" class="view">
+      <div class="login-box">
+        <h1>Zaloguj się, aby zagłosować</h1>
+        <p class="subtitle">Po zalogowaniu będziesz mógł/mogła oddać lub zmienić swój głos.</p>
+
+        <form id="loginForm" novalidate>
+          <div class="form-group">
+            <label for="email">Szkolny e-mail lub login ucznia</label>
+            <input type="text" id="email" placeholder="np. jan.kowalski@szkola.pl">
+            <span class="error-msg" id="emailError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="password">Hasło</label>
+            <input type="password" id="password" placeholder="Minimum 4 znaki">
+            <span class="error-msg" id="passwordError"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary full-width">Zaloguj się</button>
+        </form>
+        <p class="small-text" style="margin-top: 12px;">
+          To wersja demo (walidacja po stronie przeglądarki – dane zapisywane w localStorage).
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
